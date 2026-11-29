@@ -1,0 +1,26 @@
+# ==========================================
+# .gitignore for MCreator Workspaces
+# by Vatsugii
+# ==========================================
+
+# MCreator temporary / build output directories
+/build/
+/.gradle/
+/out/
+/bin/
+
+# MCreator run directory (generated Minecraft instances, logs, world saves, configs)
+/run/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Log files
+*.log
+
+# Native libraries / executable cache generated at run-time
+*.dll
+*.dylib
+*.so

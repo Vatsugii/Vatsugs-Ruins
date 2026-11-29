@@ -1,0 +1,26 @@
+{
+  "_fv": 92,
+  "_type": "structure",
+  "definition": {
+    "structure": "large_ruin_1",
+    "projection": "rigid",
+    "ignoredBlocks": [
+      "Blocks.STRUCTURE_BLOCK"
+    ],
+    "spacing": 32,
+    "separation": 12,
+    "restrictionBiomes": [
+      "#minecraft:is_overworld"
+    ],
+    "terrainAdaptation": "beard_thin",
+    "generationStep": "SURFACE_STRUCTURES",
+    "surfaceDetectionType": "WORLD_SURFACE_WG",
+    "useStartHeight": false,
+    "startHeightProviderType": "UNIFORM",
+    "startHeightMin": 0,
+    "startHeightMax": 128,
+    "size": 1,
+    "maxDistanceFromCenter": 80,
+    "jigsawPools": []
+  }
+}

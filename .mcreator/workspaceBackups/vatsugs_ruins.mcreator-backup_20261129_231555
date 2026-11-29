@@ -1,0 +1,105 @@
+{
+  "mod_elements": [
+    {
+      "name": "RuinLarge1",
+      "type": "structure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ruin_large_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/vatsugs_ruins/worldgen/structure/ruin_large_1.json",
+          "src/main/resources/data/vatsugs_ruins/worldgen/template_pool/ruin_large_1.json",
+          "src/main/resources/data/vatsugs_ruins/worldgen/structure_set/ruin_large_1.json"
+        ]
+      },
+      "path": "~/structures"
+    },
+    {
+      "name": "RuinLarge2",
+      "type": "structure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ruin_large_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/vatsugs_ruins/worldgen/structure_set/ruin_large_2.json",
+          "src/main/resources/data/vatsugs_ruins/worldgen/template_pool/ruin_large_2.json",
+          "src/main/resources/data/vatsugs_ruins/worldgen/structure/ruin_large_2.json"
+        ]
+      },
+      "path": "~/structures"
+    },
+    {
+      "name": "RuinSmall1",
+      "type": "structure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ruin_small_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/vatsugs_ruins/worldgen/structure_set/ruin_small_1.json",
+          "src/main/resources/data/vatsugs_ruins/worldgen/template_pool/ruin_small_1.json",
+          "src/main/resources/data/vatsugs_ruins/worldgen/structure/ruin_small_1.json"
+        ]
+      },
+      "path": "~/structures"
+    },
+    {
+      "name": "RuinSmall2",
+      "type": "structure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ruin_small_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/vatsugs_ruins/worldgen/structure_set/ruin_small_2.json",
+          "src/main/resources/data/vatsugs_ruins/worldgen/structure/ruin_small_2.json",
+          "src/main/resources/data/vatsugs_ruins/worldgen/template_pool/ruin_small_2.json"
+        ]
+      },
+      "path": "~/structures"
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {}
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/com/vatsugii/vatsugsruins/VatsugsRuinsMod.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/resources/META-INF/neoforge.mods.toml"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": [
+      {
+        "name": "structures",
+        "children": []
+      }
+    ]
+  },
+  "workspaceSettings": {
+    "modid": "vatsugs_ruins",
+    "modName": "Vatsug\u0027s Ruins",
+    "version": "1.0.0+mc1.21.1",
+    "description": "Adds dilapidated ruins into your world.",
+    "author": "Vatsugii",
+    "websiteURL": "https://vatsugii.github.io/",
+    "license": "All Rights Reserved",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.1",
+    "credits": "§r",
+    "modElementsPackage": "com.vatsugii.vatsugsruins"
+  },
+  "mcreatorVersion": 202600344621
+}
