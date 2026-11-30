@@ -4,9 +4,9 @@ license="All Rights Reserved"
 
 [[mods]]
 modId="vatsugs_ruins"
-version="1.0.1+mc1.21.1"
+version="1.0.1+1.21.1-neoforge"
 displayName="Vatsug's Ruins"
-updateJSONURL="https://raw.githubusercontent.com/Vatsugii/Vatsugs-Ruins/refs/heads/master/mod_update.json"
+updateJSONURL="https://raw.githubusercontent.com/vatsugii/Vatsugs-Ruins/refs/heads/master/mod_update.json"
 displayURL="https://github.com/Vatsugii/Vatsugs-Ruins"
 logoFile="logo.png"
 credits="\u00A7r"
