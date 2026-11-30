@@ -8,6 +8,12 @@ base.archivesName = "modid"
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 
+tasks.named('processResources') {
+    from("${rootDir}/LICENSE.md") {
+        into ""
+    }
+}
+
 neoForge {
     version = "21.1.232"
 
