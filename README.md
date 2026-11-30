@@ -1,6 +1,7 @@
 <p align="center">
 	<img src="https://i.imgur.com/xaiJM0b.png" alt="Vatsug's Ruins Banner" width=1152>
 </p>
+
 # Vatsug's Ruins
 ## About
 Vatsug's Ruins is a world generation mod for NeoForge. It introduces old, abandoned stone structures to your world generation. Players can explore these ancient ruins during their journeys across the land.
