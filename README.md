@@ -3,7 +3,7 @@
 </p>
 
 ## About
-Vatsug's Ruins is a world generation mod for NeoForge. It introduces old, abandoned stone structures to your world generation. Players can explore these ancient ruins during their journeys across the land.
+Vatsug's Ruins is a world generation mod for Minecraft. It introduces old, abandoned stone structures to your world generation. Players can explore these ancient ruins during their journeys across the land.
 
 ## Features
 - **New World Structures**: Generates small and large ruin variants throughout the terrain.
