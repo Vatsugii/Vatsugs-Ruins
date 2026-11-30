@@ -1,0 +1,42 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="vatsugs_ruins"
+version="1.0.1+mc1.21.1"
+displayName="Vatsug's Ruins"
+updateJSONURL="https://raw.githubusercontent.com/Vatsugii/Vatsugs-Ruins/refs/heads/master/update.json"
+displayURL="https://github.com/Vatsugii/Vatsugs-Ruins"
+credits="\u00A7r"
+authors="Vatsugii"
+description="A mod that adds dilapidated ruin structures into your Minecraft world."
+
+# Start of user code block mod configuration
+# End of user code block mod configuration
+
+[[mixins]]
+    config = "vatsugs_ruins.mixins.json"
+
+# Start of user code block custom mixins
+# End of user code block custom mixins
+
+[[dependencies.vatsugs_ruins]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.232,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.vatsugs_ruins]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="AFTER"
+    side="BOTH"
+
+
+
+
+# Start of user code block dependencies configuration
+# End of user code block dependencies configuration
