@@ -2,7 +2,7 @@
     "homepage": "https://github.com/Vatsugii/Vatsugs-Ruins",
     "1.21.1": {
         "1.0.0": "Initial release.",
-		"1.0.1": "Fixed incorrect structure data for 'vatsugs_ruins:ruin_large_2'. \nReduced spawn rate for structures."
+		"1.0.1": "- Fixed incorrect structure data for 'vatsugs_ruins:ruin_large_2'. \n- Reduced spawn rate for each structures."
     },
     "promos": {
         "1.21.1-latest": "1.0.1",
